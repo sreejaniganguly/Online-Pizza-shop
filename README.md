@@ -1,16 +1,14 @@
-# 🍕 Homemade Pizza Shop
+# 🍕 Bella Crusta
 
-A modern, responsive online pizza shop website built with HTML, CSS, and JavaScript. Explore the menu, discover delicious pizzas, and enjoy a smooth, interactive shopping experience.
+Craving a delicious pizza? We've got you covered! 🍕
+
+Homemade Pizza Shop brings the joy of a neighbourhood pizzeria to your screen. It's a modern online pizza shop concept designed to make discovering your next favourite pizza simple, fun, and convenient.
+
+From exploring the menu to putting together your order, the goal is to create a smooth and enjoyable experience with an appealing design and interactive features.
 
 ### 🌐 Live Demo
 
-🚀 Coming soon! (Deployment link will be added here.)
-
-### 📌 About The Project
-
-Homemade Pizza Shop is a frontend web development project designed to provide a simple and enjoyable online pizza ordering experience.
-
-The website focuses on clean UI, responsive design, and interactive functionality to make browsing and ordering pizzas easy across different devices.
+ Coming soon!!
 
 ### ✨ Features
 
@@ -40,7 +38,7 @@ Screenshots of the website will be added here once the project is completed.
 - Build interactive user interfaces.
 - Gain hands-on experience in developing and deploying a real-world frontend project.
 
-** 👩‍💻 Author
+**👩‍💻 Author**
 
 Created with ❤️ as a frontend development project.
 
