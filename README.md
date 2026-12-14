@@ -12,13 +12,13 @@ From exploring the menu to putting together your order, the goal is to create a 
 
 ### ✨ Features
 
-- 📱 Fully responsive design
-- 🍕 Interactive pizza menu
-- 🛒 Add-to-cart functionality
-- ➕ Increase and decrease item quantities
-- 💰 Dynamic cart total calculation
-- 🎨 Clean and user-friendly interface
-- ⚡ Interactive elements using vanilla JavaScript
+- Fully responsive design
+-  Interactive pizza menu
+-  Add-to-cart functionality
+-  Increase and decrease item quantities
+-  Dynamic cart total calculation
+-  Clean and user-friendly interface
+-  Interactive elements using vanilla JavaScript
 
 ### 🛠️ Built With
 
