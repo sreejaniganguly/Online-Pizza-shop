@@ -22,9 +22,9 @@ From exploring the menu to putting together your order, the goal is to create a 
 
 ### 🛠️ Built With
 
-- HTML5 – Website structure
-- CSS3 – Styling, layouts and responsive design
-- JavaScript (ES6+) – Interactivity and functionality
+- HTML – Website structure
+- CSS – Styling, layouts and responsive design
+- JavaScript  – Interactivity and functionality
 
 ### 📸 Screenshots
 
