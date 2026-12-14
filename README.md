@@ -1,4 +1,4 @@
-## 🍕 Homemade Pizza Shop
+# 🍕 Homemade Pizza Shop
 
 A modern, responsive online pizza shop website built with HTML, CSS, and JavaScript. Explore the menu, discover delicious pizzas, and enjoy a smooth, interactive shopping experience.
 
