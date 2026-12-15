@@ -28,7 +28,7 @@ From exploring the menu to putting together your order, the goal is to create a 
 
 ### 📸 Screenshots
 
-Screenshots of the website will be added here once the project is completed.
+![project screenshot](ss1.jpeg)
 
 ### 🎯 Project Goals
 
